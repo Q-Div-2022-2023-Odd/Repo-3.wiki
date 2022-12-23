@@ -1,10 +1,5 @@
-	1)NAME : SAMBHAV L
-        ROLL NO : 1726
-        2)NAME : NARAYAN SARAWAD
-        ROLL NO : 1761
-        3)NAME :ANILKUMAR KULKARNI
-        ROLL NO : 1720
-        4)NAME : VAISHNAVI PATTAR
-        ROLL NO : 1751 
-        5)NAME : BINDU.M.N
-        ROLL NO : 1770
+      SAMBHAV L            1726
+      NARAYAN SARAWAD      1761
+      ANILKUMAR KULKARNI   1720
+      VAISHNAVI PATTAR     1751 
+      BINDU.M.N            1770
