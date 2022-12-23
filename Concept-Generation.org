@@ -1,0 +1,17 @@
+Activity 1   
+
+|Sl.No.|Functions from User Perspective | Functions from Designer perspective|
+|1 | Draws Rangoli | Portable
+|2 |   | user-friendly|
+|3 |   | Read the user input|
+|4 |   | Process the data|
+|5 |   | Display the design|
+|6 |   | Sense the rangoli|
+|7 |   | Draw the indicated design|
+|8 |   | Detect the rangoli level|
+|9 |   | Indication to refill|
+|10 |   | Work for 60 minutes continuously|
+|11 |   | Turn on and off the knob|
+|12 |   | Ensure constant speed while drawing|
+|13 |   | Machine on and off|
+
