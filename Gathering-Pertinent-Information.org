@@ -2,7 +2,7 @@ GATHERING PERTINENT INFORMATION
 
 |Sl.NO| COMPONENTS / PARTS USED| MACHANISM / WORKING PRINCIPLE IDENTIFIED|Link|
 		
-|1|	60/30 RPM DC MOTOR|	When Electric fields & magnetic fields interact,a mechanical force creses.|https://youtu.be/GwUikivkpK0|
+|1|	60/30 RPM DC MOTOR|	When Electric fields & magnetic fields interact,a mechanical force creses.|[[https://youtu.be/GwUikivkpK0][https://youtu.be/GwUikivkpK0]]|
 		
 |2|	STEPPER MOTOR DRIVER ULN2003|	Delivers a higher current gain than a single transisty & enables the low voltage low current output of a micro -controller to drive a high current stepper motor.|https://www.engineersgarage.com/?s=Stepper+motor+drive+uln2003|
 		
