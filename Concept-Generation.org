@@ -17,3 +17,14 @@ Activity 1   
 
 
 
+Activity 3 
+
+Morphological Chart:
+					
+|Serial No.|Subfunctions|Means 1|Means 2|Means 3|Means 4|
+|1|On button|Automatic |button|	||	
+|2|Filling of the rangoli|By Hand|	|||		
+|3|Sense the rangoli|Sensor|	Display|	||	
+|4|Hold the bottle|	Nuts ,Bolts|	String|	Robotic Hand||	
+|5|Shape of the bottle|	Cylindrical|	Rectangle|	||	
+|6|Draw rangoli designs|	By Hand|	Rangoli bot|	Cone|	Stencils|
