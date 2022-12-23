@@ -1,5 +1,10 @@
-      SAMBHAV L            1726
-      NARAYAN SARAWAD      1761
-      ANILKUMAR KULKARNI   1720
-      VAISHNAVI PATTAR     1751 
-      BINDU.M.N            1770
+TEAM NUMBER-3
+
+RANGOLI BOT
+
+|Name|Roll No.|Mail ID|     
+|BINDU.M.N|1770|01fe22bcs291@kletech.ac.in|
+|VAISHNAVI PATTAR|1751 |01fe22bee085@kletech.ac.in|
+|SAMBHAV L |1726|01fe22bec251@kletech.ac.in|
+|NARAYAN SARAWAD |1761|01fe22bec261@kletech.ac.in|
+|ANILKUMAR KULKARNI|1720|01fe22bee071@kletech.ac.in|
