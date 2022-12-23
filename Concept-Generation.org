@@ -1,4 +1,4 @@
-Activity 1   
+Activity 1: 
 
 |Sl.No.|Functions from User Perspective | Functions from Designer perspective|
 |1 | Draws Rangoli | Portable
@@ -16,10 +16,9 @@ Activity 1   
 |13 |   | Machine on and off|
 
 
+Activity 3: 
 
-Activity 3 
-
-Morphological Chart:
+Morphological Chart
 					
 |Serial No.|Subfunctions|Means 1|Means 2|Means 3|Means 4|
 |1|On button|Automatic |button|	||	
@@ -28,3 +27,14 @@ Morphological Chart:
 |4|Hold the bottle|	Nuts ,Bolts|	String|	Robotic Hand||	
 |5|Shape of the bottle|	Cylindrical|	Rectangle|	||	
 |6|Draw rangoli designs|	By Hand|	Rangoli bot|	Cone|	Stencils|
+
+
+
+
+Activity 4:
+
+Selection of means for each concepts			
+|Subfunctions|Concept 1|Concept 2|Concept 3|Concept 4|
+| Movement|wheels|conveyer belt|||		
+|sense the rangoli|sensor|display|buzzer|led|
+|draw rangoli|bottle|bottle|bottle|bottle|
