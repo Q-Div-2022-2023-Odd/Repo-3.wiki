@@ -10,14 +10,14 @@ To design a semiautomatic rangoli bot, which must be a portable with less than 2
 				
 |Sl.No.|Questions|Answers|Objective|Function|Constraints|			
 |1	|What must be the maximum cost of the machine?|Around Rs.5000|||YES|
-|2	|What should be the dimensions of the machine?|not more than 1.5ft*1.5ft*1.5ft|||YES|
+|2	|What should be the dimensions of the machine?| 2ft*2ft|||YES|
 |3	|What should be the maximum weight of the machine?|less than 1.5 kgs|||YES|
-|4	|What must be the shape of the rangoli bot?|hexagonal|YES|||		
-|5	|What type of designs should the bot draw?|Free hand designs|YES|||		
+|4	|What must be the shape of the rangoli bot?|rectangular|YES|||		
+|5	|What type of designs should the bot draw?|Simple designs|YES|||		
 |6	|Which colour of rangoli can be used ?|white|||YES|
 |7	|Upto to how many minutes,it should work continuously?|20 minutes|||YES|
 |8	|It should be automatic or semi-automatic?|semi-automatic||YES||	
-|9	|How much quantity of rangoli the machine should hold?|500 grams|||YES|
+|9	|How much quantity of rangoli the machine should hold?|350 grams|||YES|
 |10	|How should the rangoli bot look?|attractive||YES||	
 |11	|Any indications to be used?|Indicate to refill||YES||	
 |12	|What must be the thickness of rangoli to be dispensed?|0.3 cm|||YES|
