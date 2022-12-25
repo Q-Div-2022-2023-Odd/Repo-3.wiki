@@ -24,7 +24,7 @@ Morphological Chart
 |2|Filling of the rangoli|By Hand|	|||		
 |3|Sense the rangoli|Sensor|	Display|	||	
 |4|Hold the bottle|	Nuts ,Bolts|	String|	Robotic Hand||	
-|5|Shape of the bottle|	Cylindrical|	Rectangle|	||	
+|5|Stand the bot at suitable position|GPS Receivers|Cables |count steps|	
 |6|Draw rangoli designs|	By Hand|	Rangoli bot|	Cone|	Stencils|
 
 
