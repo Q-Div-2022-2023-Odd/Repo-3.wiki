@@ -3,10 +3,36 @@ Task 1
 Assign weights to the objectives
 
 | Objectives | Weights|  
-| portability|        |
-| user friendly|      |
-| Budget |            |
-| Design |            |
-| Size    |           |
-| Durable |           |
-| Handling |          |
+| portability|  7     |
+| user friendly| 6    |
+| Budget  |   10      |
+| Size    |  5        |
+| Durability |  9     |
+| Handling |      8   |
+
+
+TASK 2 
+
+Write Pugh chart for 4 alternative designs shown in figures 
+
+| Design Objectives| Weights | Design 1 | Design 2 | Design 3 | Design 4 | 
+| Portability |              |          | DATUM    |          |          |
+| User Friendly |            |          | DATUM    |          |          |
+| Budget |      |            |          | DATUM    |          |          |
+| Size |        |            |          | DATUM    |          |          |
+| Durability |     |            |          | DATUM    |          |          |
+| Handling |    |            |          | DATUM    |          |          |
+
+
+TASK 3 
+
+
+| Design No. |Objective | Score Allocated |  Justification for the Score |
+|  1.        | Portability |
+|            | User friendly |  
+|            |  Budget       |
+|            | Size          |
+||Durability|
+||Handling |
+| 2.|Portability |
+|
