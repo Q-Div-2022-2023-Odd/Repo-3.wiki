@@ -2,23 +2,5 @@ GATHERING PERTINENT INFORMATION
 
 |Sl.NO| COMPONENTS / PARTS USED| MACHANISM / WORKING PRINCIPLE IDENTIFIED|Link|
 		
-|1|	60/30 RPM DC MOTOR|	When Electric fields & magnetic fields interact,a mechanical force creses.|[[https://youtu.be/GwUikivkpK0][https://youtu.be/GwUikivkpK0]]|
-		
-|2|	STEPPER MOTOR DRIVER ULN2003|	Delivers a higher current gain than a single transisty & enables the low voltage low current output of a micro -controller to drive a high current stepper motor.|https://www.engineersgarage.com/?s=Stepper+motor+drive+uln2003|
-		
-|3|	BREADBOARD 400 POINTS|	Most Electronic components in Electronic circuits can be interconnected by inserting their leads /terminals into the holes & then making connections through appropriately.|https://youtu.be/6WReFkfrUIk|
-		
-|4|	IR SENSOR	|An IR proximity sensor works by applying a voltage to a pair of IR light-Emitting diodes which in turn, emit infrared light.|https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/|
-		
-|5|	2 CHANNEL RELAY MODULE 5V 10A|	It is an automatic switch that is commonly used in an automatic control circuit to control a high current using a low current signal.|https://www.elprocus.com/5v-relay-module/|	
-		
-|6|	POTENTOMETER 10V|	The basic principle of the potentiometer  is that the potential drop across any section of the wire will be diretly propotional to the light of wire, provided the wire is of the uniform cross sectional area and a uniform current flows through the wire.|https://components101.com/resistors/potentiometer|
-		
-|7|	RESISTOR|	Resistor absorbs the Electrical Energy in where it acts as a hindrance to flow of Electricity by reducing the voltage and  is dissipated as heat.|https://www.circuitstoday.com/working-of-resistors|
-		
-|8|	ARDUINO MEGA 2560|	Arduino uses a hardware known of the Arduino development board & software for developing the code know as  the Arduino IDE.|https://www.theengineeringprojects.com/2018/06/introduction-to-arduino-mega-2560.html|
-		
-|9|	TOY SERVO SG90|	Servo motors have a  gear that reduces the rotational speed of the motors by reducing its RPM & increasing the torque.|https://phi-education.com/store/micro-servo-motor-SG90|
-		
-		
+|1|	DC motors,conveyor belt|	XY plotter.|[[https://www.youtube.com/watch?v=eudffGy1EMk][https://www.youtube.com/watch?v=eudffGy1EMk]]|
 		
