@@ -37,4 +37,4 @@ Selection of means for each concepts
 |Subfunctions|Concept 1|Concept 2|Concept 3|Concept 4|
 | Movement|wheels|conveyer belt|||		
 |sense the rangoli|sensor|display|buzzer|led|
-|draw rangoli|bottle|bottle|bottle|bottle|
+|draw rangoli|bottle|stencils|spoon|hand|
