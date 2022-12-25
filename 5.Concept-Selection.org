@@ -35,4 +35,22 @@ TASK 3
 ||Durability|
 ||Handling |
 | 2.|Portability |
-|
+||User friendly|
+||Budget|
+||Size|
+||Durability|
+||Handling|
+|3.|Portability|
+|| User friendly|
+|| Budget |
+|| Size |
+||Durability |
+||Handling|
+|4.|Portability |
+|| User friendly |
+|| Budget |
+||Size |
+||Durability |
+||Handling |
+
+
