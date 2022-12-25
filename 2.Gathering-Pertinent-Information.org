@@ -2,5 +2,5 @@ GATHERING PERTINENT INFORMATION
 
 |Sl.NO| COMPONENTS / PARTS USED| MACHANISM / WORKING PRINCIPLE IDENTIFIED|Link|
 		
-|1|	DC motors,conveyor belt|	XY plotter.|[[https://www.youtube.com/watch?v=eudffGy1EMk][https://www.youtube.com/watch?v=eudffGy1EMk]]|
-		
+|1|DC motors, conveyor belt , acrylic sheets |XY plotter.|[[https://www.youtube.com/watch?v=eudffGy1EMk][https://www.youtube.com/watch?v=eudffGy1EMk]]|
+|2|DC motors, conveyor belt , steel sheets |XY plotter.|[[https://www.youtube.com/watch?v=jtjHtS3lrxo][https://www.youtube.com/watch?v=jtjHtS3lrxo]]		
