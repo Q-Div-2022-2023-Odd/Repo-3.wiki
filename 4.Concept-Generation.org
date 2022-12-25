@@ -2,7 +2,7 @@ Activity 1: 
 
 |Sl.No.|Functions from User Perspective | Functions from Designer perspective|
 |1 |   | Read the user input |
-|2 |   | Process the data |
+|2 |   | Stand at the suitable position|
 |3 |   | display the design |
 |4 |   | sense the rangoli |
 |5 |   | Draw the indicated design |
@@ -37,3 +37,4 @@ Selection of means for each concepts
 |Movement|Wheels|Conveyer belt|Gear drives|Belt drives		
 |Sense the rangoli|Sensor|Display|Buzzer|Led|
 |Draw rangoli|Bottle|Stencils|Spoon|Hand|
+|On and off|Buttons|Remote|Display|
