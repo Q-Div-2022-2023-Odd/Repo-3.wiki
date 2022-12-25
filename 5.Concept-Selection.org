@@ -5,4 +5,6 @@ Assign weights to the objectives
 | Objectives | Weights|  
 | portability|        |
 | user friendly|      |
+| Budjet |            |
 |
+
