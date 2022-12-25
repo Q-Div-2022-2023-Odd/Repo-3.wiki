@@ -6,7 +6,7 @@ Activity 1: 
 |3 |   | display the design |
 |4 |   | sense the rangoli |
 |5 |   | Draw the indicated design |
-|6 |   | Draw freehand d rangoli designs |
+|6 |   | Draw freehand rangoli designs |
 |7 |   | Detect the rangoli level |
 |8 |   | Indication to refill |
 |9 |   | Store rangoli in a bottle tightly without leakage |
