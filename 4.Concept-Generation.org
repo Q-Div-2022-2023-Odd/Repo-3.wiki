@@ -1,19 +1,18 @@
 Activity 1: 
 
 |Sl.No.|Functions from User Perspective | Functions from Designer perspective|
-|1 | Draws Rangoli | Portable
-|2 |   | user-friendly|
-|3 |   | Read the user input|
-|4 |   | Process the data|
-|5 |   | Display the design|
-|6 |   | Sense the rangoli|
-|7 |   | Draw the indicated design|
-|8 |   | Detect the rangoli level|
-|9 |   | Indication to refill|
-|10 |   | Work for 60 minutes continuously|
-|11 |   | Turn on and off the knob|
-|12 |   | Ensure constant speed while drawing|
-|13 |   | Machine on and off|
+|1 |   | Read the user input |
+|2 |   | Process the data |
+|3 |   | display the design |
+|4 |   | sense the rangoli |
+|5 |   | Draw the indicated design |
+|6 |   | Draw freehand d rangoli designs |
+|7 |   | Detect the rangoli level |
+|8 |   | Indication to refill |
+|9 |   | Store rangoli in a bottle tightly without leakage |
+|10 |   | Turn on or off the knob |
+|11 |   | machine on or off |
+
 
 
 Activity 3: 
@@ -35,6 +34,6 @@ Activity 4:
 
 Selection of means for each concepts			
 |Subfunctions|Concept 1|Concept 2|Concept 3|Concept 4|
-| Movement|wheels|conveyer belt|||		
-|sense the rangoli|sensor|display|buzzer|led|
-|draw rangoli|bottle|stencils|spoon|hand|
+|Movement|Wheels|Conveyer belt|Gear drives|Belt drives		
+|Sense the rangoli|Sensor|Display|Buzzer|Led|
+|Draw rangoli|Bottle|Stencils|Spoon|Hand|
