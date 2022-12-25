@@ -20,7 +20,7 @@ Write Pugh chart for 4 alternative designs shown in figures
 | User Friendly |            |          | DATUM    |          |          |
 | Budget |      |            |          | DATUM    |          |          |
 | Size |        |            |          | DATUM    |          |          |
-| Durability |     |            |          | DATUM    |          |          |
+| Durability |     |            |       | DATUM    |          |          |
 | Handling |    |            |          | DATUM    |          |          |
 
 
