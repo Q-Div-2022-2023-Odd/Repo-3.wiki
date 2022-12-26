@@ -8,7 +8,7 @@
 |3	|What should be the maximum weight of the machine?|less than 1.5 kgs|||YES|
 |4	|What must be the shape of the rangoli bot?|rectangular|YES|||		
 |5	|What type of designs should the bot draw?|Simple designs|YES|||		
-|6	|Which colour of rangoli can be used ?|white|||YES|
+|6	|Which colour of rangoli must  be used ?|white|||YES|
 |7	|Upto to how many minutes,it should work continuously?|20 minutes|||YES|
 |8	|It should be automatic or semi-automatic?|semi-automatic||YES||	
 |9	|How much quantity of rangoli the machine should hold?|350 grams|||YES|
@@ -18,9 +18,10 @@
 |13	|On what surface should the bot  must work? |Plain surface|YES| | |	
 |14	|It should be fixed or portable?|it must be portable|YES|||		
 |15	|Number of designs to be drawn at a time?|One|||YES|
-|16	|Should the machine be user friendly?|YES||YES|
+|16	|Should the machine be user friendly?|YES||YES||
 |17	|Should it indicate after completion of drawing design?|YES|	|||
-|18     |Handling of the machine   | must be easy enough TO handle |YES|||
+|18     |Handling of the machine   | must be easy enough to handle |YES|||
+|19     |Whether the bot must be durable or no?| YES|||
 
 
 
@@ -28,4 +29,15 @@
 PROBLEM DEFINITION:
 
 
-To design a semi-automatic Rangoli Bot, which must be portable and user-friendly.It must be durable and easy to handle . It should be of rectangular shape.shape.
+ Design a semi-automatic Rangoli Bot, which must be portable and user-friendly.It must be durable and easy to handle . It should be of rectangular shape and look attractive . The bot must be able to draw simple designs on a plain surface.
+
+
+
+| SL NO. | OBJECTIVES |
+|1. | Rectangular shape|
+|2.| Draw simple designs|
+|3.| It must be portable|
+|4.|It should draw simple designs|
+|5. |
+|6.| 
+|7.|
