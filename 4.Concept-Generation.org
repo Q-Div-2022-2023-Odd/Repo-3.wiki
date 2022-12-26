@@ -1,4 +1,4 @@
-# ** Activity 1: 
+Activity 1: 
 
 |Sl.No.|Functions from User Perspective | Functions from Designer perspective|
 |1 |  Should be able to draw a rangoli when design is given as input. | Read the user input |
