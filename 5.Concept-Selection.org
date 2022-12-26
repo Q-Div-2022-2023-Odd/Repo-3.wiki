@@ -15,13 +15,17 @@ TASK 2
 Write Pugh chart for 4 alternative designs shown in figures 
 
 | Design Objectives| Weights | Design 1 | Design 2 | Design 3 | Design 4 | 
-| Portability |              |          | DATUM    |   7       |          |
-| User Friendly |            |          | DATUM    |   6       |          |
-| Budget |      |            |          | DATUM    | 8         |          |
-| Durability |               |          | DATUM    |   5       |          |
-| Handling |    |            |          | DATUM    |   9       |          |
+| Portability |          7    |     +    | DATUM    |    --   |       0    |
+| User Friendly |        6    |     0     | DATUM    |    -      |     0     |
+| Budget |      |        10    |     +     | DATUM    |   +       |    +      |
+| Durability |            9   |      -    | DATUM    |     +     |     -     |
+| Handling |    |         8   |      --    | DATUM    |    0      |     --     |
+|score(+)   |                  |    17       |    0      |      19   |   10      |
+|score(-)   |                  |    - 25      |    0      |     - 20   |   - 25     |
+|Total score|                  |     -8      |    0        |     -1    |     -15    |
 
 
+ 
 TASK 3 
 
 
