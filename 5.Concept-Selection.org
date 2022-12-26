@@ -41,7 +41,7 @@ TASK 3
 ||Durability|
 ||Handling|
 |3.|Portability| |Must be easy to shift |
-|| User friendly |it must be well designed and easy to use.|
+|| User friendly | |it must be well designed and easy to use.|
 || Budget || should not exceed the specified budget|
 ||Durability |
 ||Handling| 
