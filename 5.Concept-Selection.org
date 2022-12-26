@@ -30,25 +30,25 @@ TASK 3
 
 
 | Design No. |Objective | Score Allocated |  Justification for the Score |
-|  1.        | Portability |
-|            | User friendly |  
-|            |  Budget       |
-||Durability|
-||Handling |
+|  1.        | Portability |7+|
+|            | User friendly |0|  
+|            |  Budget       |10+|
+||Durability|9-|
+||Handling |8-|
 | 2.|Portability |Datum|It is portable|
 ||User friendly|Datum|It is user friendly|
 ||Budget|Datum|It is cheaper|
 ||Durability|Datum|It is long lasting
 ||Handling|Datum|It can be easily handled|
-|3.|Portability| |Must be easy to shift |
-|| User friendly | |it must be well designed and easy to use.|
-|| Budget || should not exceed the specified budget|
-||Durability |
-||Handling| 
-|4.|Portability |
-|| User friendly |
-|| Budget |
-||Durability |
-||Handling |
+|3.|Portability|7- |Must be easy to shift |
+|| User friendly |6- |it must be well designed and easy to use.|
+|| Budget |10+| should not exceed the specified budget|
+||Durability |9+|
+||Handling|0| 
+|4.|Portability |0|
+|| User friendly |0|
+|| Budget |10+|
+||Durability |9-|
+||Handling |8-|
 
 
