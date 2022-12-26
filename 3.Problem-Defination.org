@@ -1,7 +1,7 @@
 PROBLEM DEFINITION:
 
 
-Design a semi-automatic Rangoli Bot, which must be portable and user-friendly.It must be durable and easy to handle . It should be of rectangular shape and look attractive.The bot must be able to draw simple designs on a plain surface.The cost should not exceed Rs. 5000 .The  dimensionS of the machine must be of 2ft*2ft*2ft.The bot should be able to draw designs using white colour rangoli and work continuously for 20 minutes.It must hold maximum of 350 gms of rangoli and dispense 0.3 cm thickness of rangoli.It  should draw one rangoli design at a time and indicate after completion.
+Design a semi-automatic Rangoli Bot, which must be portable and user-friendly.It must be durable and easy to handle . It should be rectangular shape and look attractive.The bot must be able to draw simple designs on a plain surface.The cost should not exceed Rs. 5000 .The  dimensionS of the machine must be of 2ft*2ft*2ft.The bot should be able to draw designs using white colour rangoli and work continuously for 20 minutes.It must hold maximum of 350 gms of rangoli and dispense 0.3 cm thickness of rangoli.It  should draw one rangoli design at a time and indicate after completion.
 
 
 				
