@@ -16,12 +16,11 @@ TASK 2
 Write Pugh chart for 4 alternative designs shown in figures 
 
 | Design Objectives| Weights | Design 1 | Design 2 | Design 3 | Design 4 | 
-| Portability |              |          | DATUM    |          |          |
-| User Friendly |            |          | DATUM    |          |          |
-| Budget |      |            |          | DATUM    |          |          |
-| Size |        |            |          | DATUM    |          |          |
-| Durability |     |            |       | DATUM    |          |          |
-| Handling |    |            |          | DATUM    |          |          |
+| Portability |              |          | DATUM    |   7       |          |
+| User Friendly |            |          | DATUM    |   6       |          |
+| Budget |      |            |          | DATUM    | 8         |          |
+| Durability |               |          | DATUM    |   5       |          |
+| Handling |    |            |          | DATUM    |   9       |          |
 
 
 TASK 3 
@@ -31,25 +30,21 @@ TASK 3
 |  1.        | Portability |
 |            | User friendly |  
 |            |  Budget       |
-|            | Size          |
 ||Durability|
 ||Handling |
 | 2.|Portability |
 ||User friendly|
 ||Budget|
-||Size|
 ||Durability|
 ||Handling|
-|3.|Portability|
-|| User friendly|
-|| Budget |
-|| Size |
+|3.|Portability| |Must be easy to shift |
+|| User friendly |it must be well designed and easy to use.|
+|| Budget || should not exceed the specified budget|
 ||Durability |
-||Handling|
+||Handling| 
 |4.|Portability |
 || User friendly |
 || Budget |
-||Size |
 ||Durability |
 ||Handling |
 
