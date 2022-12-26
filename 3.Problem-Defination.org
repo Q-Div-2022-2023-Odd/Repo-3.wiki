@@ -18,7 +18,7 @@
 |13	|On what surface should the bot  must work? |Plain surface|YES| | |	
 |14	|It should be fixed or portable?|it must be portable|YES|||		
 |15	|Number of designs to be drawn at a time?|One|||YES|
-|16	|Should the machine be user friendly?|YES||||
+|16	|Should the machine be user friendly?|YES|||
 |17	|Should it indicate after completion of drawing design?|YES|	|||
 |18     |Handling of the machine   | must be easy enough |YES|||
 
@@ -27,4 +27,5 @@
 
 PROBLEM DEFINITION:
 
-To design a semi-automatic Rangoli Bot, which must be portable and user-friendly.It must be durable and easy to handle 
+
+To design a semi-automatic Rangoli Bot, which must be portable and user-friendly.It must be durable and easy to handle . It should be of rectangular shape.shape.
