@@ -6,7 +6,6 @@ Assign weights to the objectives
 | portability|  7     |
 | user friendly| 6    |
 | Budget  |   10      |
-| Size    |  5        |
 | Durability |  9     |
 | Handling |      8   |
 
