@@ -2,12 +2,12 @@ Task 1
 
 Assign weights to the objectives
 
-| Objectives | Weights|  
-| portability|  7     |
-| user friendly| 6    |
-| Budget  |   5     |
-| Durability |  9     |
-| Handling |      8   |
+| Objectives   | Weights|  
+| portability  |  7     |
+| user friendly| 6      |
+| Budget       |   5    |
+| Durability   |  9     |
+| Handling     | 8      |
 
 
 TASK 2 
@@ -19,10 +19,10 @@ Write Pugh chart for 4 alternative designs shown in figures
 | User Friendly   |    6      |       0   | DATUM    |    -     |     0    |    0      |
 | Budget          |    5      |       +   | DATUM    |   +      |    +     |   ++      |
 | Durability      |    9      |      -    | DATUM    |     +    |     -    |     _     |
-| Handling        |     8     |     0     | DATUM    |    0     |     --   |     0     |
+| Handling        |     8     |     0     | DATUM    |    -     |     --   |     0     |
 |score(+)         |           |     12    |    0     |      19  |   10     |           |
-|score(-)         |           |     -9    |    0     |     - 20 |   - 25   |           |
-|Total score      |           |      3    |    0     |     -1   |     -15  |           |
+|score(-)         |           |     -9    |    0     |     -28  |   - 25   |           |
+|Total score      |           |      3    |    0     |     -9   |     -15  |           |
 
 
  
@@ -39,12 +39,12 @@ TASK 3
 |            | User friendly  |    DATU         |   As reference                                |
 |            |  Budget        |    DATUM        |   As reference                                |
 |            |Durability      |     DATUM       |   As reference                                |
-|            |Handling        |     DATUM       |   As reference                               
-|3.          |Portability     |                 |
-|            | User friendly  |                 |
-|            | Budget         |                 |
-|            |Durability      |                 |
-|            |Handling        |                 |
+|            |Handling        |     DATUM       |   As reference                                |
+|3.          |Portability     |     --          |  It is least poratble compared to datum.      |
+|            | User friendly  |       -         |  It is less user friendly compared to design. |
+|            | Budget         |        +        | It requires more components compared to datum.|
+|            |Durability      |        +        |  It is more durable compared to datum .       |    
+|            |Handling        |         _       | Handling is more complex than that of datum   |
 |            | User friendly  |                 |
 |            | Budget         |                 |
 |            |Durability      |                 |
