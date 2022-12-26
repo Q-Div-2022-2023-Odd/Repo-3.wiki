@@ -2,12 +2,12 @@ Task 1
 
 Assign weights to the objectives
 
-| Objectives   | Weights|  
-| portability  |  7     |
-| user friendly| 6      |
-| Budget       |   5    |
-| Durability   |  9     |
-| Handling     | 8      |
+| Objectives   | Weights |  
+| portability  |  7      |
+| user friendly|  6      |
+| Budget       |  5      |
+| Durability   |  9      |
+| Handling     |  8      |
 
 
 TASK 2 
@@ -45,14 +45,10 @@ TASK 3
 |            | Budget         |        +        | It requires more components compared to datum.|
 |            |Durability      |        +        |  It is more durable compared to datum .       |    
 |            |Handling        |         _       | Handling is more complex than that of datum   |
-|            | User friendly  |                 |
-|            | Budget         |                 |
-|            |Durability      |                 |
-|            |Handling        |                 |
-|4.|Portability |
-|| User friendly |
-|| Budget |
-||Durability |
-||Handling |
+|4.          |Portability     |
+|            | User friendly  |
+|            | Budget         |
+|            |Durability      |
+|            |Handling        |
 
 
