@@ -1,8 +1,8 @@
 Activity 1: 
 
 |Sl.No.|Functions from User Perspective | Functions from Designer perspective|
-|1 |   | Read the user input |
-|2 |   | Stand the bot at suitable position|
+|1 |  Should be able to draw a rangoli when design is given as input. | Read the user input |
+|2 |   | Place the bot at suitable position|
 |3 |   | display the design |
 |4 |   | sense the rangoli |
 |5 |   | Draw the indicated design |
