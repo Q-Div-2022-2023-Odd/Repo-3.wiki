@@ -1,0 +1,8 @@
+Activity 4:
+
+Selection of means for each concepts			
+|Subfunctions|Concept 1|Concept 2|Concept 3|Concept 4|
+|Movement|Wheels|Conveyer belt|Gear drives|Belt drives		
+|Sense the rangoli|Sensor|Display|Buzzer|Led|
+|Draw rangoli|Bottle|Stencils|Spoon|Hand|
+|On and off|Buttons|Remote|Display|
