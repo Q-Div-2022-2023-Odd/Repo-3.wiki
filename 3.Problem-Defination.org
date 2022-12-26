@@ -22,9 +22,9 @@ Design a semi-automatic Rangoli Bot, which must be portable and user-friendly .I
 |14	|It should be fixed or portable?|it must be portable|YES|||		
 |15	|Number of designs to be drawn at a time?|One|||YES|
 |16	|Should the machine be user friendly?|YES|YES|||
-|17	|Should it indicate after completion of drawing design?|YES|
+|17	|Should it indicate after completion of drawing design?
 |18     |Handling of the machine   | must be easy enough to handle |YES|||
-|19     |Whether the bot must be durable or no?| YES||YES|
+|19     |Whether the bot must be durable or no?| YES||
 
 
 
