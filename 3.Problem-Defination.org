@@ -1,16 +1,10 @@
-PROBLEM DEFINATION:
-
-To design a semiautomatic rangoli bot, which must be a portable with less than 2kg of weight. It must be user friendly and aesthetically attractive. It should work continuously for 20 minutes. It should be able to hold minimum 250 gms of rangoli. It must be durable and dispense 0.3cm thickness of rangoli and should not smudge the rangoli design.
-
-
-
 
 
 
 				
 |Sl.No.|Questions|Answers|Objective|Function|Constraints|			
 |1	|What must be the maximum cost of the machine?|Around Rs.5000|||YES|
-|2	|What should be the dimensions of the machine?| 2ft*2ft|||YES|
+|2	|What should be the dimensions of the machine?| 2ft*2ft*2ft|||YES|
 |3	|What should be the maximum weight of the machine?|less than 1.5 kgs|||YES|
 |4	|What must be the shape of the rangoli bot?|rectangular|YES|||		
 |5	|What type of designs should the bot draw?|Simple designs|YES|||		
@@ -25,4 +19,12 @@ To design a semiautomatic rangoli bot, which must be a portable with less than 2
 |14	|It should be fixed or portable?|it must be portable|YES|||		
 |15	|Number of designs to be drawn at a time?|One|||YES|
 |16	|Should the machine be user friendly?|YES||||
-|17	|Should it indicate after completion of drawoing design?|YES|	|||
+|17	|Should it indicate after completion of drawing design?|YES|	|||
+|18     |Handling of the machine   | must be easy enough |YES|||
+
+
+
+
+PROBLEM DEFINITION:
+
+To design a semi-automatic Rangoli Bot, which must be portable and user-friendly.It must be durable and easy to handle 
