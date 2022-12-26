@@ -7,7 +7,7 @@ Design a semi-automatic Rangoli Bot, which must be portable and user-friendly.It
 				
 |Sl.No.|Questions|Answers|Objective|Function|Constraints|			
 |1	|What must be the maximum cost of the machine?|Around Rs.5000|||YES|
-|2	|What should be the dimensions of the machine?| 2ft*2ft*2ft|||YES|
+|2	|What should be the dimensions of the machine?| 2ft*2ft|||YES|
 |3	|What should be the maximum weight of the machine?|less than 1.5 kgs|||YES|
 |4	|What must be the shape of the rangoli bot?|rectangular|YES|||		
 |5	|What type of designs should the bot draw?|Simple designs|YES|||		
