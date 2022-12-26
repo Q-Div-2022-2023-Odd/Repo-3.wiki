@@ -4,6 +4,6 @@ GATHERING PERTINENT INFORMATION
 		
 |1|DC motors, conveyor belt , acrylic sheets |XY plotter.|[[https://www.youtube.com/watch?v=eudffGy1EMk][https://www.youtube.com/watch?v=eudffGy1EMk]]|
 |2|DC motors, conveyor belt , steel sheets |XY plotter.|[[https://www.youtube.com/watch?v=jtjHtS3lrxo][https://www.youtube.com/watch?v=jtjHtS3lrxo]]	
-|3|Dual H Bridge |it is a motor controller breakout board which is typically used for controlling speed and direction of motors.|https://www.researchgate.net/publication/286451406_Smart_Structure_for_Automated_Rangoli#pf2
+|3|Dual H Bridge |it is a motor controller breakout board which is typically used for controlling speed and direction of motors.|[[https://www.researchgate.net/publication/286451406_Smart_Structure_for_Automated_Rangoli#pf2][https://www.researchgate.net/publication/286451406_Smart_Structure_for_Automated_Rangoli#pf2]]
 |4|Zigbee : is a wireless protocol that is used to allow smart devices such as smart locks ,sensors ,plugs to communicate with each other over a 
             PAN(Personal area network. |
