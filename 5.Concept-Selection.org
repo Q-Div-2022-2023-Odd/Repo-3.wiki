@@ -35,11 +35,11 @@ TASK 3
 |            |  Budget       |
 ||Durability|
 ||Handling |
-| 2.|Portability |
-||User friendly|
-||Budget|
-||Durability|
-||Handling|
+| 2.|Portability |Datum|It is portable|
+||User friendly|Datum|It is user friendly|
+||Budget|Datum|It is cheaper|
+||Durability|Datum|It is long lasting
+||Handling|Datum|It can be easily handled|
 |3.|Portability| |Must be easy to shift |
 || User friendly | |it must be well designed and easy to use.|
 || Budget || should not exceed the specified budget|
