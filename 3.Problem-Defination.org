@@ -24,5 +24,5 @@ To design a semiautomatic rangoli bot, which must be a portable with less than 2
 |13	|On what surface should the bot  must work? |Plain surface|YES| | |	
 |14	|It should be fixed or portable?|it must be portable|YES|||		
 |15	|Number of designs to be drawn at a time?|One|||YES|
-|16	|Should the machine be user friendly?|YES|||	
-|17	|Should it indicate after completion of drawoing design?|YES|	||
+|16	|Should the machine be user friendly?|YES||||
+|17	|Should it indicate after completion of drawoing design?|YES|	|||
