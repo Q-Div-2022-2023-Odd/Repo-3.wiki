@@ -15,7 +15,7 @@
 |10	|How should the rangoli bot look?|attractive|YES|||	
 |11	|Any indications to be used?|Indicate to refill||YES||	
 |12	|What must be the thickness of rangoli to be dispensed?|0.3 cm|||YES|
-|13	|On what surface should the bot  must work? |Plain surface|YES| | |	
+|13	|On what surface should the bot  must work? |Plain surface|YES| | |	|
 |14	|It should be fixed or portable?|it must be portable|YES|||		
 |15	|Number of designs to be drawn at a time?|One|||YES|
 |16	|Should the machine be user friendly?|YES|YES|||
