@@ -10,3 +10,5 @@ GATHERING PERTINENT INFORMATION
 |4|DC motors, rods, gears, steppers, color dispenser |Microcontroller with steppers and dc motor connections.| [[https://mrinalsproject.wordpress.com/2020/07/31/the-rang-bot/]]
 |5|Acrylic sheets, linkages,motors|Linkage mechanisms|[[https://www.youtube.com/watch?v=b425VXnXYhY][https://www.youtube.com/watch?v=b425VXnXYhY]]|
 |6|Overhead camera,servo motors|Zigbee module|[[https://www.youtube.com/watch?v=W8Rcg6lYPcU][https://www.youtube.com/watch?v=W8Rcg6lYPcU]]|
+|7|Motors,rods|Rack pinion mechanism|[[https://www.youtube.com/watch?v=urSn8x7NfRU][https://www.youtube.com/watch?v=urSn8x7NfRU]]|
+|8|Wheels,|Roller mechanism|[[https://www.youtube.com/watch?v=hBTwELkWjx4][https://www.youtube.com/watch?v=hBTwELkWjx4]]|
