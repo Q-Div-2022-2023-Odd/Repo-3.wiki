@@ -1,4 +1,4 @@
-Task 1
+* 5.1
 
 Assign weights to the objectives
 
@@ -10,7 +10,7 @@ Assign weights to the objectives
 | Handling     |  8      |
 
 
-TASK 2 
+** 5.2 
 
 Write Pugh chart for 4 alternative designs shown in figures 
 
@@ -26,7 +26,7 @@ Write Pugh chart for 4 alternative designs shown in figures
 
 
  
-TASK 3 
+*** 5.3 
 
 
 | Design No. |Objective       | Score Allocated |  Justification for the Score                  |         
