@@ -2,7 +2,7 @@ Task 1
 
 Assign weights to the objectives
 
-| Objectives   | Weights |  
+| Objectives   | Weights |
 | portability  |  7      |
 | user friendly|  6      |
 | Budget       |  5      |
