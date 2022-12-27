@@ -20,7 +20,11 @@
 |15.| Number of designs to be drawn at a time ? | One | CONSTRAINT |
 |16.| Should the despenser be placed at suitable position before drawing the designs ? | Yes | FUNCTION |
 |17.| Should the machine sense the presence of rangoli ?| Yes | FUNCTION |
+|18.| Need any indications to re fill the bottle ? | Yes | FUNCTION |
 |18.| Should it indicate after the completion of drawing ?| Yes | FUNCTION |
+|19.| Do you want to store the rangoli in the bottle tightly without leakeage ?| Yes | FUNCTION|
+|20.| The machine should not smudge the already drawn design | Yes | FUNCTION |
+
 
 
 
@@ -89,7 +93,8 @@
     | 1. | Place the dispenser at the suitable position. |
     | 2. | Sense the rangoli. | 
     | 3. | Indicate after completion of drawing. |
-    | 4. | Should not smudge the already  drawn design. |
+    | 4. | Hold the rangoli tightly in the bottle without leakage. |
+    | 5. | Should not smudge the already  drawn design. |
 
 
 
@@ -107,8 +112,9 @@ Problem definition version 1.3
     Design a semi-automatic Rangoli Bot, which must be portable and user-friendly.It must be durable and easy to handle.It should be of rectangular shape 
     and look attractive .The bot must be able to draw simple designs on a plain surface.The cost of making the machine should not exceed Rs. 5000 .The  
     dimensions of the machine must be of 2ft*2ft.It should work continuously for 20 minutes .It must hold maximum of  350 gms of rangoli and dispense 0.3 
-    cm thickness of white rangoli .draw one rangoli design at a time The dispenser must be placed at the suitable position . It machinme should sense the 
-    presence of rangoli. The machine should indicate after drawing the design and it should not smudge the already drawn  rangoli design.
+    cm thickness of white rangoli .draw one rangoli design at a time The dispenser must be placed at the suitable position . The rangoli must be held 
+    tightly in the bottle without any leakage .It machine should sense the  presence of rangoli. The machine should indicate after drawing the design and 
+    it should not smudge the already drawn  rangoli design.
 
 
 
