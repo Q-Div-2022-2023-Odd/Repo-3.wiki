@@ -8,16 +8,17 @@
 |6. | Should the machine be user friendly?| Yes, it must be user friendly |OBJECTIVE|
 |7.| How should the bot look ?|Attractive | OBJECTIVE |
 |8.| What should be the dimensions of the machine?|2ft*2ft |CONSTRAINT|
-|9.| What must be the maximum weight of the machine ?| Less than 1.5 kgs | CONSTRAINT |
-|10.|  Which colour of rangoli must be used ? | White | CONSTRAINT |
-|11.| How much quantity of rangoli must be stored in the bottle ? |350 grams |CONSTRAINT |
-|12.| What is the duration upto which the machine must work continuously ?| 20 minutes |CONSTRAINT |
-|13.| What must be the thickness of rangoli to be dispensed ?| 0.3 cm | CONSTRAINT |
-|14.| Number of designs to be drawn at a time ? | One | CONSTRAINT |
-|15.|Should the despenser be placed at suitable position before drawing the designs ? | Yes | FUNCTION |
-|16.| Should the machine sense the presence of rangoli ?| Yes | FUNCTION |
-|17.| Should it indicate after the completion of drawing ?| Yes | FUNCTION |
-|18.|  What must be the maximum cost of the machine? | Around Rs 5000 | FUNCTION | 
+|9. | What must be the maximum cost of the machine? | Around Rs 5000 |
+|10.| What must be the maximum weight of the machine ?| Less than 1.5 kgs | CONSTRAINT |
+|11.|  Which colour of rangoli must be used ? | White | CONSTRAINT |
+|12.| How much quantity of rangoli must be stored in the bottle ? |350 grams |CONSTRAINT |
+|13.| What is the duration upto which the machine must work continuously ?| 20 minutes |CONSTRAINT |
+|14.| What must be the thickness of rangoli to be dispensed ?| 0.3 cm | CONSTRAINT |
+|15.| Number of designs to be drawn at a time ? | One | CONSTRAINT |
+|16.| Should the despenser be placed at suitable position before drawing the designs ? | Yes | FUNCTION |
+|17.| Should the machine sense the presence of rangoli ?| Yes | FUNCTION |
+|18.| Should it indicate after the completion of drawing ?| Yes | FUNCTION |
+
 
 
 
@@ -28,7 +29,7 @@
 
 |Sl.No|  Observation from Surveys	|Requirements
 |1.  |	Weight of Machine        	|It should be easy to carry and transportable
-|2.  |	                   
+|2.  |	Machine handlind               | Must be portable and light weighted.|
 |3.  | 	Cost	                 |Machine should be built with minimum budget. |
 |4.  | 	Number of designs to be drawn |	One design at a time |
 |5.  | 	Materials to be used	|Materials used to build, must be non toxic and user friendly|
@@ -49,42 +50,64 @@
 
 
  
- *Problem definition version 1.1*
+    *Problem definition version 1.1*
 
- Design a semiautomatic rangoli bot, which must be portable and user friendly. It must be easy to handle. It should be of rectangular shape and look attractive. It must be able to draw simple designs on a plane surface.
-
-
-1.4 *IDENTIFY CONSTRAINTS* : 
-
-      Table 4 
+   Design a semiautomatic rangoli bot, which must be portable and user friendly. It must be easy to handle. It should be of rectangular shape and look 
+   attractive. It must be able to draw simple designs on a plane surface.
 
 
+  1.4 *IDENTIFY CONSTRAINTS* : 
+
+      *Table 4 *
+
+      |SL. NO. | CONSTRAINTS |
+      | 1. |  The cost should not exceed Rs. 5000 |
+      | 2. | The dimensions of the bot must be 2ft*2ft |
+      | 3. | It should work for 20 minutes continuously .|
+      | 4. | It should hold maximum  350 gms of rangoli. |
+      | 5. | Dispense the rangoli of 0.3 cm thickness . |
+      | 6. | Draw one rangoli design at a time . | 
+      | 7. | Must use white colour of rangoli. |
 
 
 
 
+     *Problem definition version 1.2*
 
+    Design a semiautomatic rangoli bot, which must be portable and user friendly. It must be easy to handle. It should be of rectangular shape and look 
+   attractive. It must be able to draw simple designs on a plane surface. The cost of making the  machine should not exceed Rs. 5000.The dimensions of 
+   the machine must be of 2ft*2ft.It should work continuously for 20 minutes .It should hold maximum 350 gms of rangoli and dispense 0.3 cm thickness of 
+    white rangoli .It must be able to draw one rangoli design at a time .
+  
 
- Problem definition version 1.2
+  *1.5 ESTABLISH FUNCTIONS* :
 
-Design a semiautomatic rangoli bot, which must be portable and user friendly. It must be easy to handle. It should be of rectangular shape and look attractive. It must be able to draw simple designs on a plane surface. The cost of making the  machine should not exceed rs 5000.The dimension of the machine must be of 2ft*2ft.It should work continuously for 20 mins.It should hold maximum 350 gms of rangoli and dispense 0.3 cm thickness of rangoli. 
+    *Table 5  * : 
 
-1.5 ESTABLISH FUNCTIONS
-
-Table 5  
-
-
+    |SL. NO. | FUNCTIONS  |
+    | 1. | Place the dispenser at the suitable position. |
+    | 2. | Sense the rangoli. | 
+    | 3. | Indicate after completion of drawing. |
+    | 4. | Should not smudge the already  drawn design. |
 
 
 
 Problem definition version 1.3 
 
-Design a semiautomatic rangoli bot, which must be portable and user friendly. It must be easy to handle. It should be of rectangular shape and look attractive. It must be able to draw simple designs on a plane surface. The cost of making the  machine should not exceed rs 5000.The dimension of the machine must be of 2ft*2ft.It should work continuously for 20 mins. It should hold maximum 350 gms of rangoli and dispense 0.3 cm thickness of rangoli. 
+    Design a semiautomatic rangoli bot, which must be portable and user friendly. It must be easy to handle. It should be of rectangular shape and look 
+    attractive. It must be able to draw simple designs on a plane surface. The cost of making the  machine should not exceed rs 5000.The dimension of 
+    the machine must be of 2ft*2ft.It should work continuously for 20 mins. It should hold maximum 350 gms of rangoli and dispense 0.3 cm thickness of  
+     white rangoli.It should draw one rangoli design at a time. The dispenser must be placed at the suitable position . The machine should indicate after 
+     the completion of drawing the design and it should not smudge the already drawn rangoli design.
 
-PROBLEM DEFINITION:
+     *PROBLEM DEFINITION:*
 
 
-Design a semi-automatic Rangoli Bot, which must be portable and user-friendly .It must be durable and easy to handle . It should be rectangular shape and look attractive .The bot must be able to draw simple designs on a plain surface and should draw the design without smudging .The cost of making the machine should not exceed Rs. 5000 .The  dimensions of the machine must be of 2ft*2ft.It should work continuously for 20 minutes .It must hold maximum of 350 gms of rangoli and dispense 0.3 cm thickness of rangoli . The dispenser must be placed at the suitable position . It should sense the rangoli and draw one rangoli design at a time. The machine should indicate after drawing the design and it should not smudge the already drawn rangoli design.
+    Design a semi-automatic Rangoli Bot, which must be portable and user-friendly.It must be durable and easy to handle.It should be of rectangular shape 
+    and look attractive .The bot must be able to draw simple designs on a plain surface.The cost of making the machine should not exceed Rs. 5000 .The  
+    dimensions of the machine must be of 2ft*2ft.It should work continuously for 20 minutes .It must hold maximum of  350 gms of rangoli and dispense 0.3 
+    cm thickness of white rangoli .draw one rangoli design at a time The dispenser must be placed at the suitable position . It machinme should sense the 
+    presence of rangoli. The machine should indicate after drawing the design and it should not smudge the already drawn  rangoli design.
 
 
 
