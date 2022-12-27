@@ -22,7 +22,7 @@
 |17	|Should it indicate after completion of drawing design?|YES||YES||
 |18     |Operating the machine   | must be easy enough to operate|YES|||
 |19     |Durability of the machine| It must be durable|YES|||
-|20| Should it sense the rangoli present?|YES||
+|20| Should it sense the rangoli present?|YES|||
 
 
 
