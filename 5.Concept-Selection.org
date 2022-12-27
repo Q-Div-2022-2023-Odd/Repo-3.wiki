@@ -50,4 +50,8 @@ TASK 3
 |            | Budget         |        +        | It requires more components than that of datum|
 |            |Durability      |        _        | It less durable than that of the datum        |
 |            |Handling        |       --        | Handling is not easy as datum                 |
-|5.          |Portability     |      +          | It is more poratble than that of datum        
+|5.          |Portability     |      +          | It is more poratble than that of datum        |       
+|            |User friendly   |      0          | It is same as that of datum                   |
+|            |Budget          |      ++         | It requires more cost                         |
+|            |Durability      |      -          | It is less durable than that of datum         |
+|            |Handling        |      0          | Handling the bot is same as that of datum     |
