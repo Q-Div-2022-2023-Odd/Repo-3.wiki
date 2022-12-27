@@ -95,6 +95,7 @@
     | 3. | Indicate after completion of drawing. |
     | 4. | Hold the rangoli tightly in the bottle without leakage. |
     | 5. | Should not smudge the already  drawn design. |
+    | 6. | Indicate to re fill |
 
 
 
