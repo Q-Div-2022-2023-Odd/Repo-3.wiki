@@ -8,3 +8,5 @@ GATHERING PERTINENT INFORMATION
 |4|Zigbee | It is a wireless protocol that is used to allow smart devices such as smart locks ,sensors ,plugs to communicate with each other over a 
             PAN(Personal area network.|
 |4|DC motors, rods, gears, steppers, color dispenser |Microcontroller with steppers and dc motor connections.| [[https://mrinalsproject.wordpress.com/2020/07/31/the-rang-bot/]]
+|5|Acrylic sheets, linkages,motors|Linkage mechanisms|[[https://www.youtube.com/watch?v=b425VXnXYhY][https://www.youtube.com/watch?v=b425VXnXYhY]]|
+|6|Overhead camera,servo motors|Zigbee module|[[https://www.youtube.com/watch?v=W8Rcg6lYPcU][https://www.youtube.com/watch?v=W8Rcg6lYPcU]]|
