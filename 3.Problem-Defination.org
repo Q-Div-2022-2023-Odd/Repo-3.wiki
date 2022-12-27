@@ -10,7 +10,7 @@
 |8.| What should be the dimensions of the machine?|2ft*2ft |CONSTRAINT|
 |9.| What must be the maximum weight of the machine ?| Less than 1.5 kgs | CONSTRAINT |
 |10.|  Which colour of rangoli must be used ? | White | CONSTRAINT |
-|11.| How much quantity of rangoli must be stored in the bottle ? 350 grams |CONSTRAINT |
+|11.| How much quantity of rangoli must be stored in the bottle ? |350 grams |CONSTRAINT |
 |12.| What is the duration upto which the machine must work continuously ?| 20 minutes |CONSTRAINT |
 |13.| What must be the thickness of rangoli to be dispensed ?| 0.3 cm | CONSTRAINT |
 |14.| Number of designs to be drawn at a time ? | One | CONSTRAINT |
@@ -34,28 +34,29 @@
 |5.  | 	Materials to be used	|Materials used to build, must be non toxic and user friendly|
 
 
- 1.3 IDENTIFY CLIENTS OBJECTIVES : 
+ 1.3 *IDENTIFY CLIENTS OBJECTIVES : *
 
 
-      Table 3
+      *Table 3*
 
-      |Sl.No	Objectives |
-      | 1. |Machine should be portable. |
-      | 2. |Machine should be attractive .| 
+      |Sl.No. |	Objectives |
+      | 1. |Machine should be semi automatic |
+      | 2. |Machine should be portable.| 
       | 3. |Machine should be User-friendly. |
-      | 4. |Machine should be Semi-automatic. |
-      | 5. |
+      | 4. |Machine should be easy to handle . |
+      | 5. |Machine should be of rectangular shape.|
+      | 6. |The bot should draw simple designs on plain surface.|
 
 
  
- Problem definition version 1.1
+ *Problem definition version 1.1*
 
  Design a semiautomatic rangoli bot, which must be portable and user friendly. It must be easy to handle. It should be of rectangular shape and look attractive. It must be able to draw simple designs on a plane surface.
 
 
-1.4 IDENTIFY CONSTRAINTS 
+1.4 *IDENTIFY CONSTRAINTS* : 
 
-Table 4 
+      Table 4 
 
 
 
