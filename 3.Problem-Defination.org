@@ -1,48 +1,50 @@
-Need statement:
 
-
-1.1 QUESTION AND ANSWERS
-Table 1
-
-
-
-
-				
-|Sl.No.|Questions|Answers|Objectives|
-			
-|1	|
-|2	|What should be the dimensions of the machine?| 2ft*2ft*0.4ft|||YES|
-|3	|What should be the maximum weight of the machine?|less than 1.5 kgs|||YES|
-|4	|What must be the shape of the rangoli bot?|rectangular|YES|||		
-|5	|What type of designs should the bot draw?|Simple designs|YES|||		
-|6	|Which colour of rangoli must  be used ?|white|||YES|
-|7	|Upto to how many minutes,it should work continuously?|20 minutes|||YES|
-|8	|It should be automatic or semi-automatic?|semi-automatic|YES|||	
-|9	|How much quantity of rangoli the machine should hold?|350 grams|||YES|
-|10	|How should the rangoli bot look?|attractive|YES|||	
-|11	|Any indications to be used?|Indicate to refill||YES||	
-|12	|What must be the thickness of rangoli to be dispensed?|0.3 cm|||YES|
-|13	|On what surface should the bot  must work? |Plain surface|YES| | |	
-|14	|It should be fixed or portable?|it must be portable|YES|||		
-|15	|Number of designs to be drawn at a time?|One|||YES|
-|16	|Should the machine be user friendly?|YES|YES|||
-|17	|Should it indicate after completion of drawing design?|YES||YES||
-|18     |Operating the machine   | must be easy enough to operate|YES|||
-|19     |Durability of the machine| It must be durable|YES|||
-|20     |What are other features expected?|It must be able to indicate the end of process.||YES||
-
-1.2BASIC SURVEY AND REQUIREMENTS
-Table 2 
+|SL. NO.| QUESTIONS | ANSWERS | OBJECTIVE/CONSTRAINT/FUNCTION |
+|1. | The bot should be automatic or semi automatic?|Semi automatic |OBJECTIVE|
+|2. | What must be the shape of the rangoli bot? |Rectangular | OBJECTIVE |
+|3. | Which type of designs must the bot draw?| Simple designs |OBJECTIVE |
+|4. | On which surface the bot must work? | Plain surface |OBJECTIVE|
+|5. | It should be portable or not?| It must be portable | OBJECTIVE |
+|6. | Should the machine be user friendly?| Yes, it must be user friendly |OBJECTIVE|
+|7.| How should the bot look ?|Attractive | OBJECTIVE |
+|8.| What should be the dimensions of the machine?|2ft*2ft |CONSTRAINT|
+|9.| What must be the maximum weight of the machine ?| Less than 1.5 kgs | CONSTRAINT |
+|10.|  Which colour of rangoli must be used ? | White | CONSTRAINT |
+|11.| How much quantity of rangoli must be stored in the bottle ? 350 grams |CONSTRAINT |
+|12.| What is the duration upto which the machine must work continuously ?| 20 minutes |CONSTRAINT |
+|13.| What must be the thickness of rangoli to be dispensed ?| 0.3 cm | CONSTRAINT |
+|14.| Number of designs to be drawn at a time ? | One | CONSTRAINT |
+|15.|Should the despenser be placed at suitable position before drawing the designs ? | Yes | FUNCTION |
+|16.| Should the machine sense the presence of rangoli ?| Yes | FUNCTION |
+|17.| Should it indicate after the completion of drawing ?| Yes | FUNCTION |
+|18.|  What must be the maximum cost of the machine? | Around Rs 5000 | FUNCTION | 
 
 
 
+1.2  BASIC SURVEY AND REQUIREMENTS:
+
+     Table 2 : 
 
 
- 1.3 IDENTIFY CLIENTS OBJECTIVES 
+|Sl.No|  Observation from Surveys	|Requirements
+|1.  |	Weight of Machine        	|It should be easy to carry and transportable
+|2.  |	                   
+|3.  | 	Cost	                 |Machine should be built with minimum budget. |
+|4.  | 	Number of designs to be drawn |	One design at a time |
+|5.  | 	Materials to be used	|Materials used to build, must be non toxic and user friendly|
 
-Table 3
+
+ 1.3 IDENTIFY CLIENTS OBJECTIVES : 
 
 
+      Table 3
+
+      |Sl.No	Objectives |
+      | 1. |Machine should be portable. |
+      | 2. |Machine should be attractive .| 
+      | 3. |Machine should be User-friendly. |
+      | 4. |Machine should be Semi-automatic. |
+      | 5. |
 
 
  
