@@ -17,12 +17,12 @@ Write Pugh chart for 4 alternative designs shown in figures
 |Design objectives| Weights   | Design 1  | Design 2 | Design 3 | Design 4 | Design 5  |
 | Portability     |    7      |     +     | DATUM    |    --    |       0  |   +       |
 | User Friendly   |    6      |       0   | DATUM    |    -     |     0    |    0      |
-| Budget          |    5      |       +   | DATUM    |   +      |    +     |   ++      |
+| Budget          |    5      |       +   | DATUM    |   +      |    +     |   + +     |
 | Durability      |    9      |      -    | DATUM    |     +    |     -    |     _     |
 | Handling        |     8     |     0     | DATUM    |    -     |     --   |     0     |
-|score(+)         |           |     12    |    0     |      19  |   10     |           |
-|score(-)         |           |     -9    |    0     |     -28  |   - 25   |           |
-|Total score      |           |      3    |    0     |     -9   |     -15  |           |
+|score(+)         |           |     12    |    0     |      19  |   10     |    17     |
+|score(-)         |           |     -9    |    0     |     -28  |   - 25   |    -8     |
+|Total score      |           |      3    |    0     |     -9   |     -15  |     9     |
 
 
  
@@ -36,7 +36,7 @@ TASK 3
 |            |Durability      |      -          |  It is less durable as compared to the datum  |
 |            |Handling        |        0        |  Handling the machine is same as that of datum|
 |  2.        | Portability    |   DATUM         |   As reference                                |
-|            | User friendly  |    DATU         |   As reference                                |
+|            | User friendly  |    DATUM         |   As reference                                |
 |            |  Budget        |    DATUM        |   As reference                                |
 |            |Durability      |     DATUM       |   As reference                                |
 |            |Handling        |     DATUM       |   As reference                                |
@@ -45,10 +45,9 @@ TASK 3
 |            | Budget         |        +        | It requires more components compared to datum.|
 |            |Durability      |        +        |  It is more durable compared to datum .       |    
 |            |Handling        |         _       | Handling is more complex than that of datum   |
-|4.          |Portability     |
-|            | User friendly  |
-|            | Budget         |
-|            |Durability      |
-|            |Handling        |
-
-
+|4.          |Portability     |        0        | Portability is same as that of datum          |
+|            | User friendly  |        0        |  It is same as that of datum                  |
+|            | Budget         |        +        | It requires more components than that of datum|
+|            |Durability      |        _        | It less durable than that of the datum        |
+|            |Handling        |       --        | Handling is not easy as datum                 |
+|5.          |Portability     |      +          | It is more poratble than that of datum        
