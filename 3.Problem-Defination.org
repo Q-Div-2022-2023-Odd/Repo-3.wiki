@@ -10,7 +10,7 @@
 |5. | It should be portable or not?| It must be portable | OBJECTIVE |
 |6. | Should the machine be user friendly?| Yes, it must be user friendly |OBJECTIVE|
 |7.| How should the bot look ?|Attractive | OBJECTIVE |
-|8.| What should be the dimensions of the machine?|2ft*2ft |CONSTRAINT|
+|8.| What should be the dimensions of the machine?|2ft*2ft*0.4ft |CONSTRAINT|
 |9. | What must be the maximum cost of the machine? | Around Rs 5000 | CONSTRAINT |
 |10.| What must be the maximum weight of the machine ?| Less than 1.5 kgs | CONSTRAINT |
 |11.|  Which colour of rangoli must be used ? | White | CONSTRAINT |
@@ -112,7 +112,7 @@ Problem definition version 1.3
 
     Design a semi-automatic Rangoli Bot, which must be portable and user-friendly.It must be durable and easy to handle.It should be of rectangular shape 
     and look attractive .The bot must be able to draw simple designs on a plain surface.The cost of making the machine should not exceed Rs. 5000 .The  
-    dimensions of the machine must be of 2ft*2ft.It should work continuously for 20 minutes .It must hold maximum of  350 gms of rangoli and dispense 0.3 
+    dimensions of the machine must be of 2ft*2ft*0.4ft.It should work continuously for 20 minutes .It must hold maximum of  350 gms of rangoli and dispense 0.3 
     cm thickness of white rangoli .draw one rangoli design at a time The dispenser must be placed at the suitable position . The rangoli must be held 
     tightly in the bottle without any leakage .It machine should sense the  presence of rangoli. The machine should indicate after drawing the design and 
     it should not smudge the already drawn  rangoli design.
