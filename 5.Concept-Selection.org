@@ -1,6 +1,4 @@
-* 5.1
-
-Assign weights to the objectives
+* 5.1 Weights
 
 | Objectives   | Weights |
 | portability  |  7      |
@@ -10,9 +8,7 @@ Assign weights to the objectives
 | Handling     |  8      |
 
 
-** 5.2 
-
-Write Pugh chart for 4 alternative designs shown in figures 
+** 5.2 Pugh chart 
 
 |Design objectives| Weights   | Design 1  | Design 2 | Design 3 | Design 4 | Design 5  |
 | Portability     |    7      |     +     | DATUM    |    --    |       0  |   +       |
@@ -27,7 +23,6 @@ Write Pugh chart for 4 alternative designs shown in figures
 
  
 *** 5.3 
-
 
 | Design No. |Objective       | Score Allocated |  Justification for the Score                  |         
 |  1.        |Portability     |     +           |  It is more portable than the datum           |
