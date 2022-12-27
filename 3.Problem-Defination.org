@@ -19,16 +19,17 @@
 |14	|It should be fixed or portable?|it must be portable|YES|||		
 |15	|Number of designs to be drawn at a time?|One|||YES|
 |16	|Should the machine be user friendly?|YES|YES|||
-|17	|Should it indicate after completion of drawing design?
-|18     |Handling of the machine   | must be easy enough to handle |YES|||
-|19     |Whether the bot must be durable or no?| YES||
+|17	|Should it indicate after completion of drawing design?|||
+|18     |Operating the machine   | must be easy enough to operate|YES|||
+|19     |Durability of the machine| It must be durable|YES|||
+|20| Should it sense the rangoli present?|YES||
 
 
 
 PROBLEM DEFINITION:
 
 
-Design a semi-automatic Rangoli Bot, which must be portable and user-friendly .It must be durable and easy to handle . It should be rectangular shape and look attractive .The bot must be able to draw simple designs on a plain surface and should draw the design without smudging .The cost of making the machine should not exceed Rs. 5000 .The  dimensions of the machine must be of 2ft*2ft*2ft.It should work continuously for 20 minutes .It must hold maximum of 350 gms of rangoli and dispense 0.3 cm thickness of rangoli .It should draw one rangoli design at a time and indicate after completion.
+Design a semi-automatic Rangoli Bot, which must be portable and user-friendly .It must be durable and easy to handle . It should be rectangular shape and look attractive .The bot must be able to draw simple designs on a plain surface and should draw the design without smudging .The cost of making the machine should not exceed Rs. 5000 .The  dimensions of the machine must be of 2ft*2ft.It should work continuously for 20 minutes .It must hold maximum of 350 gms of rangoli and dispense 0.3 cm thickness of rangoli .It should draw one rangoli design at a time and indicate after completion.
 
 
 
