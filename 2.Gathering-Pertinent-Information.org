@@ -7,7 +7,9 @@ GATHERING PERTINENT INFORMATION
 |3|Dual H Bridge |it is a motor controller breakout board which is typically used for controlling speed and direction of motors.|[[https://www.researchgate.net/publication/286451406_Smart_Structure_for_Automated_Rangoli#pf2][https://www.researchgate.net/publication/286451406_Smart_Structure_for_Automated_Rangoli#pf2]]
 |4|Zigbee | It is a wireless protocol that is used to allow smart devices such as smart locks ,sensors ,plugs to communicate with each other over a 
             PAN(Personal area network.|
-|4|DC motors, rods, gears, steppers, color dispenser |Microcontroller with steppers and dc motor connections.| [[https://mrinalsproject.wordpress.com/2020/07/31/the-rang-bot/]]
+|4|DC motors, rods, gears, steppers, color dispenser |Microcontroller with steppers and dc motor connections.| 
+![bot 1](https://user-images.githubusercontent.com/119788028/210064415-d1931583-004d-4d8e-8e2f-130b0d29ba6d.png)
+[[https://mrinalsproject.wordpress.com/2020/07/31/the-rang-bot/]]
 |5|Acrylic sheets, linkages,motors|Linkage mechanisms|[[https://www.youtube.com/watch?v=b425VXnXYhY][https://www.youtube.com/watch?v=b425VXnXYhY]]|
 |6|Overhead camera,servo motors|Zigbee module|[[https://www.youtube.com/watch?v=W8Rcg6lYPcU][https://www.youtube.com/watch?v=W8Rcg6lYPcU]]|
 |7|Motors,rods|Rack pinion mechanism|[[https://www.youtube.com/watch?v=urSn8x7NfRU][https://www.youtube.com/watch?v=urSn8x7NfRU]]|
