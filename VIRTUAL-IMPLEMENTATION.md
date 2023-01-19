@@ -24,6 +24,14 @@
 
 **6.2 CIRCUIT DIAGRAM
 
+       
+![Screenshot_20230119_113058](https://user-images.githubusercontent.com/119788028/213524646-d33de0c5-579e-4432-bd77-19bedb79ee1f.png)
+
+
+![Screenshot_20230119_113241](https://user-images.githubusercontent.com/119788028/213524710-0288632c-ae48-4102-9274-36e04931950b.png)
+
+
+![Screenshot_20230119_112435](https://user-images.githubusercontent.com/119788028/213524772-118cb425-4214-4b5f-a86c-2cb6d07d272c.png)
 
 
 
