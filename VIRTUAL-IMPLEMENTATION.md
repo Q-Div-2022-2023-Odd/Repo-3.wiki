@@ -89,8 +89,12 @@
 
 ****6.4 BILL OF MATERIALS :  
 
-
-
+|Sl.No.|Part Name|Material|Description|Quantity|
+|1|
+|2|
+|3|
+|4|
+|5|
 
 
 
