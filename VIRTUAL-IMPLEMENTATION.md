@@ -58,6 +58,8 @@
 
 ***FLOW CHART 
 
+    
+![Screenshot_20230120_014726](https://user-images.githubusercontent.com/119788028/213648573-12791d9b-5c51-4fd5-bc02-9ababca03d49.png)
 
 
 
